@@ -4,7 +4,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "node index.js"
+    "dev": "node initiate && node index.js"
   },
   "keywords": [],
   "author": "",
